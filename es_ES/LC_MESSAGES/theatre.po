@@ -434,6 +434,9 @@ msgstr "¡Emotes!"
 msgid "COMMENT_FAILED_USER_BANNED"
 msgstr "No puedes publicar mensajes porque estás bloqueado."
 
+msgid "CONFIRM"
+msgstr "Confirm"
+
 msgid "CONFIRMATION_CODE"
 msgstr "Código de Confirmación"
 
@@ -3988,6 +3991,3 @@ msgstr "La apariencia y el diseño pueden variar según el dispositivo usado par
 
 msgid "YT_UPLOAD_PLUS_MEMO_PLUS"
 msgstr "Memo+"
-
-msgid "CONFIRM"
-msgstr "Confirm"

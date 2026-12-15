@@ -434,6 +434,9 @@ msgstr "Emote!"
 msgid "COMMENT_FAILED_USER_BANNED"
 msgstr "Du kan inte lägga upp meddelanden eftersom du är avstängd."
 
+msgid "CONFIRM"
+msgstr "Confirm"
+
 msgid "CONFIRMATION_CODE"
 msgstr "Confirmation Code"
 
@@ -3988,6 +3991,3 @@ msgstr "Exakt utseende kan förändras beroende på enheten videon visas på"
 
 msgid "YT_UPLOAD_PLUS_MEMO_PLUS"
 msgstr "Memo+"
-
-msgid "CONFIRM"
-msgstr "Confirm"

@@ -434,6 +434,9 @@ msgstr "Emote!"
 msgid "COMMENT_FAILED_USER_BANNED"
 msgstr "Vous ne pouvez pas envoyez de messages car vous êtes banni(e)."
 
+msgid "CONFIRM"
+msgstr "Confirm"
+
 msgid "CONFIRMATION_CODE"
 msgstr "Confirmation Code"
 
@@ -3988,6 +3991,3 @@ msgstr "L’apparence et la disposition peuvent varier en fonction de l’appare
 
 msgid "YT_UPLOAD_PLUS_MEMO_PLUS"
 msgstr "Memo+"
-
-msgid "CONFIRM"
-msgstr "Confirm"
